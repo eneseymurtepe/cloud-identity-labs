@@ -1,6 +1,6 @@
 param(
     [Parameter(Mandatory = $false)]
-    [string]$ResourceGroup = "rg-eeymurte-test",
+    [string]$ResourceGroup = "rg-lab-demo",
 
     [switch]$ExportMarkdown
 )
