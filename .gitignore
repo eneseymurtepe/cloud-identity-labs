@@ -1,0 +1,10 @@
+# Gizli anahtarlar, ID dokumleri ve yerel ciktilar
+*.pem
+*.key
+*.pfx
+*.env
+*.local.json
+*secret*
+*.log
+output/
+.vscode/
